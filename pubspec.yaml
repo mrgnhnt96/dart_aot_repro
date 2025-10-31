@@ -4,6 +4,5 @@ environment:
   sdk: ">=3.9.0 <4.0.0"
 
 dependencies:
-  slang: 4.9.0
-  crypto: ^3.0.6
+  slang: 4.9.0 # 4.9.1 contains the bug fix for the flat map
   intl: ^0.20.2

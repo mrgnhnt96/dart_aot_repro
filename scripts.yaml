@@ -1,0 +1,5 @@
+i18n:
+  - dart run slang
+  - dart format .
+
+compile: dart compile exe lib/main.dart -o app.exe
