@@ -1,0 +1,12 @@
+input_directory: lib/langs
+output_directory: lib
+output_file_name: strings.dart
+output_format: multiple_files
+namespaces: true
+timestamp: false
+flutter_integration: false
+statistics: false
+lazy: false
+
+pluralization:
+  default_parameter: count
